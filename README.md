@@ -55,8 +55,6 @@ The "lego" High-Level Features supported on all platforms are at the moment:
 
 Please find a link and credits for all open-source packages used at the end of this readme.
 
-<a href="https://discord.gg/zxPRFzKGqD" target="_blank"><img src="https://github.com/ConfettiFX/The-Forge-Media/blob/master/Screenshots/Discord.png" 
-alt="Twitter" width="20" height="20" border="0" /> Join the Discord channel at https://discord.gg/zxPRFzKGqD</a>
 
 The Forge Interactive Inc. is a [Khronos member](https://www.khronos.org/members/list)
  
